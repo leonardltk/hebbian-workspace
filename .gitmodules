@@ -1,0 +1,9 @@
+[submodule "rua"]
+	path = rua
+	url = https://github.com/Hebbian-Robotics/rua.git
+[submodule "experiments"]
+	path = experiments
+	url = https://github.com/leonardltk/hebbian-experiments.git
+[submodule "hackathon"]
+	path = hackathon
+	url = https://github.com/leonardltk/hebbian-hackathon.git
